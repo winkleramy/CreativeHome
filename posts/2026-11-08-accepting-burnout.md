@@ -1,5 +1,5 @@
 ---
-title: Accepting Burnout Revisited
+title: Accepting Burnout
 category: Moments
 excerpt: Why don't we take the blue line?
 ---
